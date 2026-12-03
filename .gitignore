@@ -28,3 +28,6 @@ dist-ssr
 .env*.local
 public/api/config.php
 
+
+# cPanel upload packages
+release
