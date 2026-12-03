@@ -9,7 +9,7 @@ interface Stat {
 
 const stats: Stat[] = [
   { value: '4', label: 'Expansion Countries' },
-  { value: '37', label: 'Systems Tested' },
+  { value: '79', label: 'Systems Tested' },
   { value: '8+', label: 'Implementation Guides Published' },
   { value: '1,600+', label: 'Trained in FHIR Fundamentals' },
 ];
